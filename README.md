@@ -7,7 +7,7 @@ A unified PlayStation 4 Linux distribution (**Raye Linux**) compatible with **Ae
 Download these files and place them on the root of a **FAT32 (MBR)** formatted USB drive:
 
 1. **`distro.tar.xz`** — Raye Linux rootfs (3.04 GB, Aeolia / Belize / Baikal unified)
-   - Download: *(paste your Google Drive / Mega / Archive.org link here — exceeds GitHub's 2 GB release limit)*
+   - Download from : [mediafire/file/3sxba79er8g38an/distro.tar.xz/file](https://www.mediafire.com/file/3sxba79er8g38an/distro.tar.xz/file) .
 2. **`bzImage`** — Unified Strawberry 7.3.4 PS4 Linux kernel
    - Download from: [blue0x1/ps4-multiboot Releases](https://github.com/blue0x1/ps4-multiboot/releases)
 3. **`initramfs.cpio.gz`** — Standard installer and boot initramfs
